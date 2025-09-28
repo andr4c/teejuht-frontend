@@ -1,0 +1,61 @@
+.navbar-light .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar .navbar-brand {
+  font-family: "Borel";
+  font-size: 40px;
+  padding: 0;
+  margin: 0;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='%23000' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(0,0,0,1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22' /%3e%3c/svg%3e") !important;
+}
+
+.navbar-collapse {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.navbar-nav {
+  width: 100%;
+}
+
+.nav-item {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.search-container {
+  max-width: 300px;
+}
+
+.rounded-circle {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+@media (min-width: 992px) {
+  .custom-button {
+    min-width: 140px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .custom-search-form {
+    display: flex;
+  }
+
+  .custom-search-form .form-control {
+    flex: 1;
+  }
+}

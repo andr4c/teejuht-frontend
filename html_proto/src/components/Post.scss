@@ -1,0 +1,63 @@
+.post-page {
+  padding-bottom: 40px;
+
+  .post-time {
+    font-size: 0.9rem;
+  }
+
+  .post-image {
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 1rem;
+  }
+
+  .post {
+    border-radius: 1rem;
+  }
+
+  .brand-logo {
+    font-family: "Borel", cursive;
+    font-size: 40px;
+  }
+
+  .card-title {
+    font-size: 1.5rem;
+  }
+
+  .card-subtitle {
+    font-size: 1rem;
+    color: #6c757d;
+  }
+
+  @media (max-width: 767px) {
+    .card-body {
+      text-align: left;
+    }
+  }
+
+  .comment-section {
+    background-color: #dbe7f0;
+    padding: 20px;
+    border-radius: 1rem;
+    min-height: 300px;
+  }
+
+  .comment-box {
+    background-color: #ffffff;
+    padding: 12px 16px;
+    border-radius: 1rem;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    font-size: 0.95rem;
+  }
+
+  .comment-box strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #333;
+  }
+
+  .comment-form .form-control {
+    border-radius: 0.5rem;
+  }
+}
